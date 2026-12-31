@@ -1,0 +1,13 @@
+{
+  "name": "pr-pilot",
+  "description": "Fix GitHub PR review comments with a team of agents (triage, coder, tester, senior reviewer). Commits as you, no AI co-author, and pushes or replies only after you approve the drafts.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Dexur Engineering"
+  },
+  "license": "MIT",
+  "network": {
+    "hosts": ["github.com", "api.github.com"]
+  },
+  "keywords": ["github", "pull-request", "code-review", "agents", "testing"]
+}

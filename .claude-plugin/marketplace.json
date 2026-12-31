@@ -1,0 +1,17 @@
+{
+  "name": "dexur-plugins",
+  "metadata": {
+    "description": "Dexur's Claude Code plugins"
+  },
+  "owner": {
+    "name": "Dexur Engineering"
+  },
+  "plugins": [
+    {
+      "name": "pr-pilot",
+      "description": "Fix GitHub PR review comments with a team of agents (triage, coder, tester, senior reviewer). Commits as you, no AI co-author, and pushes or replies only after you approve the drafts.",
+      "version": "0.1.0",
+      "source": "./plugins/pr-pilot"
+    }
+  ]
+}
